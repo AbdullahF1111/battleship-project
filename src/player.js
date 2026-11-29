@@ -36,4 +36,5 @@ export class Player {
     const coords = this.getRandomMove();
     return this.attack(enemyBoard, coords);
   }
+  
 }
