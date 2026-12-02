@@ -101,7 +101,3 @@ battleship-project/
 - **Webpack Configuration:** Managing separate development and production builds, CSS injection, and relative asset paths (`publicPath`) for GitHub Pages deployment.
 
 ---
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
